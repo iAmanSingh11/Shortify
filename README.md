@@ -186,7 +186,7 @@ Building Shortify helped me gain practical experience with:
 **Aman Singh**
 
 - GitHub: https://github.com/iAmanSingh11
-- LinkedIn: *()*
+- LinkedIn: *https://www.linkedin.com/in/iamansingh11*
 
 
 **If you found this project interesting, consider giving it a star!**
