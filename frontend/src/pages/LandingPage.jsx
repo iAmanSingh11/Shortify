@@ -34,7 +34,7 @@ const LandingPage = () => {
           <span className="text-brand-600">Understand your audience.</span>
         </h1>
         <p className="mt-5 text-lg text-ink-600 max-w-2xl mx-auto">
-          shortify turns long URLs into powerful, trackable short links — with real-time analytics, QR codes,
+          shortify turns long URLs into powerful, trackable short links with real-time analytics, QR codes,
           password protection, and expiration control, built for scale.
         </p>
 
@@ -52,7 +52,7 @@ const LandingPage = () => {
             Shorten it free <ArrowRight size={16} />
           </button>
         </form>
-        <p className="text-xs text-ink-400 mt-3">No credit card required · Free forever plan</p>
+        <p className="text-xs text-ink-400 mt-3">No subscription required · Free forever plan</p>
       </section>
 
       <section className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pb-24">
